@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Complaint filed with SCJC against McLennan County District Judge Gina Long over affair with sheriff’s deputy including encounter in chambers",
+      "source": "KWTX",
+      "url": "https://www.kwtx.com/2026/12/11/complaint-filed-against-mclennan-county-judge-over-affair-with-deputy/",
+      "summary": "The State Commission on Judicial Conduct received a certified-mail complaint on December 10, 2026, against 170th District Court Judge Gina Long (McLennan County). The complaint alleges an extramarital affair with a sheriff’s deputy that included a sexual encounter in the judge’s chambers; text messages are cited. Judge Long publicly acknowledged the affair, expressed shame, and stated she will remain on the bench. Texas Rangers are separately investigating the deputy on unrelated matters. Long was appointed by Governor Abbott in April 2026 and won the Republican primary unopposed in November.",
+      "area": "Statewide / McLennan County",
+      "quality": "High (local television news reporting based on the complaint filer and the judge’s own statement)",
+      "image": "https://gray-kwtx-prod.gtv-cdn.com/resizer/v2/VAIMXUT3X5CXPGZBKSCNJFQVFE.png?auth=e116504e214bc1b85ab4d667cb70460b63ab5a038b62f5a577a45c285c22c9d1&width=1200&height=600&smart=true"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "State Commission on Judicial Conduct releases Fiscal Year 2026 Annual Report",
+      "source": "Texas Bar Blog / SCJC",
+      "url": "https://blog.texasbar.com/2026/12/articles/uncategorized/state-commission-on-judicial-conduct-releases-annual-report-5/",
+      "summary": "The SCJC published its FY 2026 annual report covering September 1, 2025–August 31, 2026. The Commission opened 1,463 cases (approximately 14% increase over FY 2025), disposed of 1,353 cases, and took disciplinary action in 84 cases. Dispositions included public and private sanctions, orders of additional education, five voluntary resignations in lieu of discipline, and seven suspensions. Full report available on scjc.texas.gov.",
+      "area": "Statewide / SCJC",
+      "quality": "High (official Commission report and State Bar announcement)",
+      "image": null
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ABA rates Texas Supreme Court Justice James P. Sullivan “not qualified” for federal district court nomination, citing altercation and drinking",
+      "source": "ABA Journal",
+      "url": "https://www.abajournal.com/news/article/aba-gives-texas-judicial-candidate-not-qualified-rating-citing-alleged-altercation",
+      "summary": "The American Bar Association Standing Committee on the Federal Judiciary gave a unanimous “not qualified” rating to Texas Supreme Court Justice James P. Sullivan for a federal district court seat. The letter to the Senate Judiciary Committee cited an alleged physical altercation with a staff member while Sullivan was a sitting justice and repeated corroborated reports of excessive drinking in professional settings. Sullivan lost reelection to the Texas Supreme Court in the November 2026 midterms.",
+      "area": "Statewide / Texas Supreme Court / Federal nomination",
+      "quality": "High (ABA official rating letter reported by ABA Journal)",
+      "image": "https://www.abajournal.com/images/main_images/Texas_Justice_James_P_Sullivan.jpg"
+    },
     {
       "date": "2026-12-03",
       "title": "Dolcefino Media files SCJC complaint against Judge Missy Medary alleging misuse of judicial title in short-term rental advocacy",
